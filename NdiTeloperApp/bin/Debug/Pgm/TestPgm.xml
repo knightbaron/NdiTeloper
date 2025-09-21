@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<BangumiSetting>
+    <Title>これはテスト番組です</Title>
+
+    <KoumokuSetting>
+        <Title>あいさつ</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>事故</Title>
+
+        <ResourceSetting>
+            <Title>場所</Title>
+            <FolderPath>C:\Work\テロップ\ocean/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>インタビュー1</Title>
+            <FolderPath>C:\Work\テロップ\iland/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>インタビュー2</Title>
+            <FolderPath>C:\Work\テロップ\School/</FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>コロナ</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>イベント</Title>
+
+        <ResourceSetting>
+            <Title>場所</Title>
+            <FolderPath>C:\Work\テロップ\ocean/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>会長挨拶</Title>
+            <FolderPath>C:\Work\テロップ\iland/</FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>さようなら</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+</BangumiSetting>
+
+

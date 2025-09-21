@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<BangumiSetting>
+    <Title>これはテスト番組です</Title>
+
+    <KoumokuSetting>
+        <Title>あいさつ</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>交通事故</Title>
+
+        <ResourceSetting>
+            <Title>場所</Title>
+            <FolderPath>C:\Work\テロップ\事故場所/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント1</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント2</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント3</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント4</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント5</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+        <ResourceSetting>
+            <Title>警察コメント6</Title>
+            <FolderPath>C:\Work\テロップ\警察コメント/</FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>コロナ</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>地方祭</Title>
+
+        <ResourceSetting>
+            <Title>地方団体</Title>
+            <FolderPath>C:\Work\テロップ\お祭り/</FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+    <KoumokuSetting>
+        <Title>さようなら</Title>
+
+        <ResourceSetting>
+            <Title>なし</Title>
+            <FolderPath></FolderPath>
+        </ResourceSetting>
+    </KoumokuSetting>
+
+</BangumiSetting>
+
+
