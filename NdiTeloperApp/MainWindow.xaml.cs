@@ -512,6 +512,8 @@ namespace NdiTeloperApp
                     //OA情報更新(NEXTと同じとなる）
                     OA_SELECT.Set(NewNextKoumoku, NewNextResource);
                     LogWrite("OA -> Koumoku={0} , Resource={1}", NewNextKoumoku, NewNextResource);
+
+                    Take_Button.IsEnabled = true;
                 }
                 else
                 {

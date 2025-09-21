@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Work\\NDI\\NdiTeloperApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|C:\\Work\\NDI\\NdiTeloperApp\\nditeloperapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|c:\\work\\ndi\\nditeloperapp\\nditeloperapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|solutionrelative:nditeloperapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -19,7 +19,7 @@
       "RelativeMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|solutionrelative:nditeloperapp\\thumnail.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|c:\\work\\ndi\\nditeloperapp\\nditeloperapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|C:\\Work\\NDI\\NdiTeloperApp\\nditeloperapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{3BF70FA9-5389-4135-8781-96D6013C4CA8}|NdiTeloperApp\\NdiTeloperApp.csproj|solutionrelative:nditeloperapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,6 +66,19 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NdiTeloperApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "NdiTeloperApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAmwBICAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T15:37:46.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml",
@@ -73,8 +86,7 @@
               "ToolTip": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml",
               "RelativeToolTip": "NdiTeloperApp\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-20T12:32:33.515Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T12:32:33.515Z"
             },
             {
               "$type": "Document",
@@ -86,8 +98,7 @@
               "RelativeToolTip": "NdiTeloperApp\\Util.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T16:51:16.878Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T16:51:16.878Z"
             },
             {
               "$type": "Document",
@@ -99,8 +110,7 @@
               "RelativeToolTip": "NdiTeloperApp\\EventArgs.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAADwvyEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T16:07:47.52Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T16:07:47.52Z"
             },
             {
               "$type": "Document",
@@ -112,8 +122,7 @@
               "RelativeToolTip": "NdiTeloperApp\\KoumokuUI.xaml.cs",
               "ViewState": "AgIAAFoAAAAAAAAAAAAmwKAAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T14:48:16.412Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T14:48:16.412Z"
             },
             {
               "$type": "Document",
@@ -124,8 +133,7 @@
               "ToolTip": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\KoumokuUI.xaml",
               "RelativeToolTip": "NdiTeloperApp\\KoumokuUI.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-20T14:28:20.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T14:28:20.072Z"
             },
             {
               "$type": "Document",
@@ -137,8 +145,7 @@
               "RelativeToolTip": "NdiTeloperApp\\Thumnail.xaml.cs",
               "ViewState": "AgIAAHIAAAAAAAAAAAAYwJUAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T14:17:42.813Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T14:17:42.813Z"
             },
             {
               "$type": "Document",
@@ -149,21 +156,7 @@
               "ToolTip": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\Thumnail.xaml",
               "RelativeToolTip": "NdiTeloperApp\\Thumnail.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-20T13:49:15.51Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "NdiTeloperApp\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Work\\NDI\\NdiTeloperApp\\NdiTeloperApp\\MainWindow.xaml.cs",
-              "RelativeToolTip": "NdiTeloperApp\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAEAAAAAAAAAADwvyQEAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T15:37:46.182Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-20T13:49:15.51Z"
             },
             {
               "$type": "Document",
@@ -175,8 +168,7 @@
               "RelativeToolTip": "NdiTeloperApp\\SubData.cs",
               "ViewState": "AgIAADQAAAAAAAAAAAAmwHAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T16:27:28.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T16:27:28.024Z"
             },
             {
               "$type": "Document",
@@ -200,8 +192,7 @@
               "RelativeToolTip": "NdiTeloperApp\\Setting.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAYwBoAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T15:39:37.471Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T15:39:37.471Z"
             }
           ]
         }
